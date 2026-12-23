@@ -1,116 +1,114 @@
 <div align="center">
 
-![Saksham Jain — Full stack developer](assets/banner.svg)
+<img src="assets/intro.gif" width="100%" alt="Saksham Jain — animated terminal introduction: full stack developer, web, AI and mobile, building since 2020" />
 
-**Data Science & AI student at Masters Union University**
+<br />
 
-From browser games to full stack applications, AI workflows and mobile experiences.
+[![Email](https://img.shields.io/badge/EMAIL-0d1724?style=for-the-badge&logo=gmail&logoColor=67d5ff)](mailto:jainsaksham983@gmail.com)
+[![Instagram](https://img.shields.io/badge/INSTAGRAM-0d1724?style=for-the-badge&logo=instagram&logoColor=75e0c1)](https://www.instagram.com/sakshamjain.1704/)
+[![GitHub](https://img.shields.io/badge/GITHUB-0d1724?style=for-the-badge&logo=github&logoColor=ffffff)](https://github.com/SakshamJain17)
 
-[![Email](https://img.shields.io/badge/Email-Let%27s_talk-38bdf8?style=for-the-badge&logo=gmail&logoColor=white)](mailto:jainsaksham983@gmail.com)
-[![GitHub](https://img.shields.io/badge/GitHub-SakshamJain17-1e293b?style=for-the-badge&logo=github&logoColor=white)](https://github.com/SakshamJain17)
-[![Instagram](https://img.shields.io/badge/Instagram-sakshamjain.1704-6366f1?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/sakshamjain.1704/)
+### Hey, I'm Saksham 👋
 
-[Selected work](#selected-work) · [Tech stack](#tech-stack) · [My-building-history](#my-building-history) · [Connect](#connect)
+Full stack developer studying **Data Science & AI at Masters Union University**.  
+Started with JavaScript games. Now working across web, AI and mobile.
 
 </div>
 
----
+<br />
 
-## A little about me
-
-I'm **Saksham**, a **full stack developer** studying **Data Science & AI at Masters Union University**. I build across interfaces, backend services and the workflows that connect them.
-
-My GitHub journey started in **September 2020** with JavaScript games and experiments. Since then, my work has expanded into web applications, AI-assisted products and native mobile development. I keep the early projects here because they show how I learned: by making things, revisiting them and trying something harder.
-
-- **Building across:** web applications, AI workflows and mobile interfaces.
-- **Exploring through projects:** computer vision, document processing and conversational tools.
-- **Current direction:** bringing data and AI into useful, approachable software.
-
-## At a glance
+## 🧰 Tools I build with
 
 <div align="center">
 
-| **88** repositories | **57** public | **31** private | **Since 2020** |
-| :---: | :---: | :---: | :---: |
-| Total owned repositories | Open to explore | Work kept private | First repo: September 26 |
+<img src="https://skillicons.dev/icons?i=js,ts,python,swift,java,html,css&theme=dark" alt="JavaScript, TypeScript, Python, Swift, Java, HTML and CSS" />
+<br /><br />
+<img src="https://skillicons.dev/icons?i=react,nextjs,fastapi,postgres,supabase,docker,git,github,vercel&theme=dark" alt="React, Next.js, FastAPI, PostgreSQL, Supabase, Docker, Git, GitHub and Vercel" />
 
 </div>
 
-<sub>Repository snapshot: December 23, 2026. Includes forks and project iterations; repository counts are not counts of distinct products. Yearly history below uses repository creation dates.</sub>
+<br />
 
-## Selected work
+## 🚀 On my workbench
 
-### 01 / ALLURÉ
-**A wardrobe you can actually work with.**
+<table>
+<tr>
+<td width="50%" valign="top">
 
-A personal wardrobe and styling application: photograph clothes, review garment labels, find combinations from what you own and save outfits. The project spans a web experience, an Android preview and a native iPhone app, with garment imaging and pose-assisted placement experiments.
+### 👕 ALLURÉ
+**Your wardrobe. More possibilities.**
 
-`Swift` `Python` `Web` `Computer vision` `Supabase`
+Photograph clothes, put outfits together and save looks. Web, Android preview and native iPhone development.
 
-[Explore the website](https://allure-sable.vercel.app/) · [Public submission & technical details](https://github.com/SakshamJain17/RTY-Buildathon)
+`Swift` `Python` `Computer vision`
 
-### 02 / cIAo
-**Part of my current project portfolio.**
+[Website ↗](https://allure-sable.vercel.app/) · [Public repo ↗](https://github.com/SakshamJain17/RTY-Buildathon)
 
-A project I'm developing alongside my wider web and AI work. More details will be added here as the project is documented.
+</td>
+<td width="50%" valign="top">
 
-`In development` · `Details coming soon`
+### 💬 cIAo
+**In development.**
 
-### 03 / VERITAS
-**From documents to claims you can inspect.**
+One of my current projects. A proper walkthrough will go here when the project is documented.
 
-A document-verification prototype that extracts claims, links them to source regions, retrieves evidence and records review decisions. Built around an application workspace, a Python API and a structured evidence pipeline. The demo uses a synthetic registry.
+`Work in progress`
 
-`Next.js` `React` `TypeScript` `Python` `FastAPI` `PostgreSQL` `OCR`
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 
-[Project website](https://veritas1-0.vercel.app/)
+### 🔎 VERITAS
+**Trace the claim back to the source.**
 
-### 04 / PointPilot
-**A conversational approach to rewards travel.**
+Document extraction, evidence retrieval and claim-by-claim review in one workspace. Prototype with a synthetic registry.
 
-A trip-planning prototype that combines a conversational interface, a manual points wallet, transfer comparisons and itinerary planning. Includes a web dashboard and a native SwiftUI preview. Travel inventory is simulated and booking is sandboxed.
+`Next.js` `FastAPI` `OCR` `PostgreSQL`
 
-`Next.js` `TypeScript` `AI tool calling` `SwiftUI`
+[Website ↗](https://veritas1-0.vercel.app/)
 
-[Project website](https://pointpilot-alpha.vercel.app/)
+</td>
+<td width="50%" valign="top">
 
-<sub>Selected work includes prototypes and collaborative development. The linked project documentation describes available features and limitations. Some source repositories remain private.</sub>
+### ✈️ PointPilot
+**Plan a trip around your points.**
 
-## Tech stack
+Conversational travel planning, a manual points wallet and transfer comparisons. Simulated inventory; sandbox booking.
 
-| Area | Technologies across my projects |
-| :--- | :--- |
-| **Languages** | JavaScript · TypeScript · Python · Swift · HTML · CSS · Java |
-| **Web** | React · Next.js · responsive interfaces |
-| **Backend & data** | FastAPI · SQLAlchemy · PostgreSQL · SQLite · Supabase |
-| **AI & document workflows** | Tool calling · evidence retrieval · OCR · computer vision |
-| **Mobile** | SwiftUI · Apple Vision · Android web-based app packaging |
-| **Development** | Git · GitHub · GitHub Actions · Docker · Vercel |
+`TypeScript` `Next.js` `SwiftUI`
 
-## My building history
+[Website ↗](https://pointpilot-alpha.vercel.app/)
 
-**The early games are still here. So is everything I learned from them.**
+</td>
+</tr>
+</table>
 
-| Year | Repositories created | Chapter |
-| :--- | :---: | :--- |
-| 2020 | 18 | First repositories: T-Rex, paddle bounce, physics experiments and JavaScript fundamentals. |
-| 2021 | 26 | Games, multiplayer racing, virtual pets, early websites and a Java project. |
-| 2022 | 7 | App projects: E-Library, Spectagram, storytelling and Stellar Stage. |
-| 2023 | 1 | Book-Renting-App joins the archive. |
-| 2024 | 4 | DART iterations and a new portfolio. |
-| 2025 | 1 | A hackathon repository marks the next chapter. |
-| 2026 | 31 | Web, AI and mobile work, including ALLURÉ, VERITAS and PointPilot. |
+## 📊 The repo shelf
 
-<sub>Counts include public and private repositories, forks and separate iterations. These are creation-date milestones, not a contribution or commit history.</sub>
+<!-- STATS:START -->
+| Public repos · auto-updated | Total · Dec 23, 2026 snapshot | Private · Dec 23, 2026 snapshot |
+| :---: | :---: | :---: |
+| **57** | **88** | **31** |
 
-### Start where I started
+<sub>Public count updated 2026-12-23 UTC. Total/private counts are dated snapshots. Configure PROFILE_STATS_TOKEN to refresh the full account.</sub>
+<!-- STATS:END -->
 
-[**T-Rex Runner**](https://github.com/SakshamJain17/trex-running-game) — my earliest repository, created September 26, 2020.  
-[**Paddle Bounce**](https://github.com/SakshamJain17/paddle-bounce) — an early game recreation.  
-[**Angry Birds**](https://github.com/SakshamJain17/Angry-Birds) — part of my JavaScript game-building chapter.  
-[**Monkey Chunky**](https://github.com/SakshamJain17/Monkey-Chunky) — a word phonics game.  
-[**Book-Renting-App**](https://github.com/SakshamJain17/Book-Renting-App) — from the 2023 app-building chapter.  
-[**DART**](https://github.com/SakshamJain17/DART) — part of my 2024 web-project archive.
+## 🕹️ From T-Rex to today
+
+<!-- HISTORY:START -->
+```text
+2020  ██████████████████                   18
+2021  ██████████████████████████           26
+2022  ███████                               7
+2023  █                                     1
+2024  ███                                   3
+2026  ██                                    2
+```
+<sub>Public repositories created per year, including forks and iterations. Updated 2026-12-23 UTC.</sub>
+<!-- HISTORY:END -->
+
+[**First repo: T-Rex Runner ↗**](https://github.com/SakshamJain17/trex-running-game) · [**Angry Birds ↗**](https://github.com/SakshamJain17/Angry-Birds) · [**DART ↗**](https://github.com/SakshamJain17/DART)
 
 <details>
 <summary><b>Explore the public repository archive by year</b></summary>
@@ -141,18 +139,13 @@ A trip-planning prototype that combines a conversational interface, a manual poi
 
 </details>
 
-## Connect
-
-I'm interested in conversations about full stack development, AI applications and ideas worth building.
-
-**[Email me](mailto:jainsaksham983@gmail.com)** · **[Instagram](https://www.instagram.com/sakshamjain.1704/)** · **[Explore my GitHub](https://github.com/SakshamJain17?tab=repositories)**
-
 ---
 
 <div align="center">
 
-**Started with a game. Still building the next thing.**
+### Have something in mind?
 
-<sub>Saksham Jain · Full stack developer</sub>
+**[jainsaksham983@gmail.com](mailto:jainsaksham983@gmail.com)**  
+[Instagram](https://www.instagram.com/sakshamjain.1704/) · [GitHub](https://github.com/SakshamJain17)
 
 </div>
