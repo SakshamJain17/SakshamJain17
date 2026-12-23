@@ -94,18 +94,12 @@ Conversational travel planning, a manual points wallet and transfer comparisons.
 <sub>Public count updated 2026-12-23 UTC. Total/private counts are dated snapshots. Configure PROFILE_STATS_TOKEN to refresh the full account.</sub>
 <!-- STATS:END -->
 
-## 🕹️ From T-Rex to today
+## 🕹️ From day one
 
 <!-- HISTORY:START -->
-```text
-2020  ██████████████████                   18
-2021  ██████████████████████████           26
-2022  ███████                               7
-2023  █                                     1
-2024  ███                                   3
-2026  ██                                    2
-```
-<sub>Public repositories created per year, including forks and iterations. Updated 2026-12-23 UTC.</sub>
+![From day one — all owned repositories created per year](assets/history.svg)
+
+<sub>All 88 owned repositories, public and private. Snapshot: December 23, 2026. Includes forks and project iterations. Full-account automatic refresh requires PROFILE_STATS_TOKEN.</sub>
 <!-- HISTORY:END -->
 
 [**First repo: T-Rex Runner ↗**](https://github.com/SakshamJain17/trex-running-game) · [**Angry Birds ↗**](https://github.com/SakshamJain17/Angry-Birds) · [**DART ↗**](https://github.com/SakshamJain17/DART)
