@@ -91,7 +91,7 @@ Conversational travel planning, a manual points wallet and transfer comparisons.
 | :---: | :---: | :---: |
 | **57** | **88** | **31** |
 
-<sub>Public count updated 2026-12-24 UTC. Total/private counts are dated snapshots. Configure PROFILE_STATS_TOKEN to refresh the full account.</sub>
+<sub>Public count updated 2026-12-25 UTC. Total/private counts are dated snapshots. Configure PROFILE_STATS_TOKEN to refresh the full account.</sub>
 <!-- STATS:END -->
 
 ## 🕹️ From day one
