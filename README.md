@@ -89,9 +89,9 @@ Conversational travel planning, a manual points wallet and transfer comparisons.
 <!-- STATS:START -->
 | Public repos · auto-updated | Total · Dec 23, 2026 snapshot | Private · Dec 23, 2026 snapshot |
 | :---: | :---: | :---: |
-| **57** | **88** | **31** |
+| **56** | **88** | **31** |
 
-<sub>Public count updated 2026-12-25 UTC. Total/private counts are dated snapshots. Configure PROFILE_STATS_TOKEN to refresh the full account.</sub>
+<sub>Public count updated 2026-12-26 UTC. Total/private counts are dated snapshots. Configure PROFILE_STATS_TOKEN to refresh the full account.</sub>
 <!-- STATS:END -->
 
 ## 🕹️ From day one
